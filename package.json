@@ -8,6 +8,10 @@
     "test:api": "vitest run --config test/config/vitest.config.mjs",
     "test:coverage": "node -e \"require('fs').mkdirSync('reports/unit',{recursive:true})\" && node --test --experimental-test-coverage --test-coverage-include=src/**/*.js --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=reports/unit/lcov.info test/unit/*.test.js",
     "test:api:coverage": "vitest run --config test/config/vitest.config.mjs --coverage",
+    "test:e2e": "playwright test --config test/config/playwright.config.js",
+    "test:e2e:headed": "playwright test --config test/config/playwright.config.js --headed",
+    "test:e2e:ui": "playwright test --config test/config/playwright.config.js --ui",
+    "test:e2e:report": "playwright show-report reports/e2e/html",
     "build": "node scripts/build-frontend.js",
     "seed": "node src/seed/seed.js",
     "test:jmeter": "node scripts/run-jmeter.js",
@@ -36,6 +40,7 @@
     "mongoose": "^9.9.2"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@vitest/coverage-v8": "^5.0.5",
     "axios": "^1.21.0",
     "vitest": "^5.0.5"

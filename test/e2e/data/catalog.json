@@ -1,0 +1,107 @@
+{
+  "home": {
+    "secciones": [
+      {
+        "titulo": "Más vendidos",
+        "productos": [
+          "Sérum Hidratante Ácido Hialurónico",
+          "Base de Maquillaje Mate",
+          "Paleta de Sombras Neutras",
+          "Perfume Floral Esencia"
+        ]
+      },
+      {
+        "titulo": "Nuevos productos",
+        "productos": [
+          "Protector Solar FPS 50+",
+          "Shampoo Sólido Ecológico",
+          "Crema de Manos Karité",
+          "Bruma Facial Refrescante"
+        ]
+      }
+    ]
+  },
+  "navigation": [
+    {
+      "enlace": "Maquillaje",
+      "ruta": "/categoria/maquillaje",
+      "titulo": "Maquillaje",
+      "productos": ["Base de Maquillaje Mate", "Paleta de Sombras Neutras"]
+    },
+    {
+      "enlace": "Skincare",
+      "ruta": "/categoria/skincare",
+      "titulo": "Skincare",
+      "productos": [
+        "Sérum Hidratante Ácido Hialurónico",
+        "Protector Solar FPS 50+",
+        "Bruma Facial Refrescante"
+      ]
+    },
+    {
+      "enlace": "Promociones",
+      "ruta": "/promociones",
+      "titulo": "Promociones",
+      "tituloPestana": "Promociones | Distrito Cosmético",
+      "productos": ["Base de Maquillaje Mate", "Perfume Floral Esencia", "Crema de Manos Karité"]
+    }
+  ],
+  "search": [
+    {
+      "caso": "coincidencia parcial por nombre",
+      "termino": "paleta",
+      "productos": ["Paleta de Sombras Neutras"]
+    },
+    {
+      "caso": "término sin resultados",
+      "termino": "esmalte de uñas",
+      "productos": []
+    },
+    {
+      "caso": "término sin tildes",
+      "termino": "serum",
+      "productos": ["Sérum Hidratante Ácido Hialurónico"],
+      "defectoConocido": "DEF-01: la API filtra con una expresión regular sensible a tildes y reemplaza el resultado que la SPA ya había filtrado sin tildes."
+    }
+  ],
+  "productDetail": [
+    {
+      "caso": "producto disponible",
+      "producto": "Base de Maquillaje Mate",
+      "categoria": "Maquillaje",
+      "precio": 18500,
+      "disponibilidad": "Disponible",
+      "puedeAgregar": true
+    },
+    {
+      "caso": "producto agotado",
+      "producto": "Sérum Hidratante Ácido Hialurónico",
+      "categoria": "Skincare",
+      "precio": 15000,
+      "disponibilidad": "Agotado",
+      "puedeAgregar": false
+    }
+  ],
+  "currency": [
+    {
+      "caso": "conversión a dólares disponible",
+      "moneda": "USD",
+      "producto": "Base de Maquillaje Mate",
+      "respuesta": { "status": 200, "body": { "ok": true, "data": { "amount": 1, "from": "crc", "to": "usd", "rate": 0.002, "result": 0.002 } } },
+      "monedaFinal": "USD",
+      "simbolo": "USD",
+      "precioEsperado": 37,
+      "aviso": null
+    },
+    {
+      "caso": "servicio de tipo de cambio caído",
+      "moneda": "USD",
+      "producto": "Base de Maquillaje Mate",
+      "respuesta": { "status": 502, "body": { "ok": false, "error": "No fue posible obtener el tipo de cambio." } },
+      "monedaFinal": "CRC",
+      "simbolo": "₡",
+      "precioEsperado": 18500,
+      "aviso": "Se muestran precios en colones."
+    }
+  ]
+}

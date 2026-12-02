@@ -31,6 +31,9 @@ coverage
 reports/jmeter/
 reports/api/
 reports/unit/
+reports/e2e/
+test-results/
+playwright-report/
 test/api-tests/.presentation-build/
 test/jmeter/rendimiento-insumos.local.csv
 *.lcov

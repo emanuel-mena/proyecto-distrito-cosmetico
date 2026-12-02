@@ -1,0 +1,26 @@
+{
+  "guestAdd": {
+    "producto": "Paleta de Sombras Neutras",
+    "categoria": "/categoria/maquillaje",
+    "mensaje": "Producto agregado al carrito."
+  },
+  "quantityLimit": {
+    "producto": "Protector Solar FPS 50+",
+    "categoria": "/categoria/skincare",
+    "stock": 3
+  },
+  "removeAndClear": {
+    "productos": [
+      { "nombre": "Shampoo Sólido Ecológico", "cantidad": 1 },
+      { "nombre": "Crema de Manos Karité", "cantidad": 2 }
+    ],
+    "eliminar": "Shampoo Sólido Ecológico",
+    "mensajeVacio": "El carrito quedó vacío."
+  },
+  "guestCheckout": {
+    "producto": "Perfume Floral Esencia",
+    "categoria": "/categoria/fragancias",
+    "usuario": "cliente",
+    "mensaje": "Inicia sesión para finalizar tu compra."
+  }
+}
