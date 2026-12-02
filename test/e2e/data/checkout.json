@@ -1,0 +1,29 @@
+{
+  "purchase": {
+    "usuario": "cliente",
+    "productos": [
+      { "nombre": "Paleta de Sombras Neutras", "cantidad": 2 },
+      { "nombre": "Shampoo Sólido Ecológico", "cantidad": 1 }
+    ],
+    "entrega": { "telefono": "8888-1234", "direccion": "Heredia, San Pablo, 200 m sur de la iglesia" },
+    "mensaje": "¡Compra realizada exitosamente!"
+  },
+  "deliveryValidation": [
+    { "caso": "sin teléfono", "telefono": "", "direccion": "Cartago centro" },
+    { "caso": "sin dirección", "telefono": "8888-1234", "direccion": "" },
+    { "caso": "solo espacios en blanco", "telefono": "   ", "direccion": "   " }
+  ],
+  "deliveryValidationSetup": {
+    "usuario": "cliente",
+    "productos": [{ "nombre": "Base de Maquillaje Mate", "cantidad": 1 }],
+    "mensaje": "Ingresa un teléfono y una dirección de entrega."
+  },
+  "insufficientStock": {
+    "usuario": "cliente",
+    "producto": "Protector Solar FPS 50+",
+    "cantidad": 2,
+    "stockTrasCompraConcurrente": 1,
+    "entrega": { "telefono": "8888-4321", "direccion": "Alajuela, Grecia" },
+    "mensaje": "Stock insuficiente para Protector Solar FPS 50+"
+  }
+}

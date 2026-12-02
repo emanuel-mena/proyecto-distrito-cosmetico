@@ -1,0 +1,134 @@
+{
+  "users": {
+    "admin": {
+      "nombre": "Andrea Solano",
+      "correo": "admin@e2e.test",
+      "password": "AdminE2E-2026!",
+      "rol": "admin"
+    },
+    "cliente": {
+      "nombre": "Laura Méndez",
+      "correo": "laura@e2e.test",
+      "password": "ClienteE2E-2026",
+      "rol": "cliente"
+    }
+  },
+  "categories": [
+    { "nombre": "Cabello", "activa": true },
+    { "nombre": "Corporal", "activa": true },
+    { "nombre": "Fragancias", "activa": true },
+    { "nombre": "Maquillaje", "activa": true },
+    { "nombre": "Skincare", "activa": true }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "nombre": "Sérum Hidratante Ácido Hialurónico",
+      "categoria": "Skincare",
+      "precio": 15000,
+      "descripcion": "Sérum facial de hidratación profunda para todo tipo de piel, reduce líneas de expresión.",
+      "imagen": "img/serum.webp",
+      "disponible": false,
+      "seccion": "mas_vendidos",
+      "promocion": false,
+      "stock": 0
+    },
+    {
+      "id": 2,
+      "nombre": "Base de Maquillaje Mate",
+      "categoria": "Maquillaje",
+      "precio": 18500,
+      "descripcion": "Base líquida de cobertura construible y acabado mate prolongado.",
+      "imagen": "img/base.webp",
+      "disponible": true,
+      "seccion": "mas_vendidos",
+      "promocion": true,
+      "stock": 28
+    },
+    {
+      "id": 3,
+      "nombre": "Paleta de Sombras Neutras",
+      "categoria": "Maquillaje",
+      "precio": 22000,
+      "descripcion": "12 tonos de sombras altamente pigmentadas para un look de día y noche.",
+      "imagen": "img/paleta.jpg",
+      "disponible": true,
+      "seccion": "mas_vendidos",
+      "promocion": false,
+      "stock": 18
+    },
+    {
+      "id": 4,
+      "nombre": "Perfume Floral Esencia",
+      "categoria": "Fragancias",
+      "precio": 35000,
+      "descripcion": "Fragancia de mujer con notas de jazmín y vainilla. Larga duración.",
+      "imagen": "img/perfume.webp",
+      "disponible": true,
+      "seccion": "mas_vendidos",
+      "promocion": true,
+      "stock": 6
+    },
+    {
+      "id": 5,
+      "nombre": "Protector Solar FPS 50+",
+      "categoria": "Skincare",
+      "precio": 12500,
+      "descripcion": "Protector solar ligero, sin sensación grasosa, ideal para uso diario.",
+      "imagen": "img/sunscreen.webp",
+      "disponible": true,
+      "seccion": "nuevos_productos",
+      "promocion": false,
+      "stock": 3
+    },
+    {
+      "id": 6,
+      "nombre": "Shampoo Sólido Ecológico",
+      "categoria": "Cabello",
+      "precio": 6500,
+      "descripcion": "Shampoo en barra libre de sulfatos para cabello graso a normal.",
+      "imagen": "img/shampoo.webp",
+      "disponible": true,
+      "seccion": "nuevos_productos",
+      "promocion": false,
+      "stock": 20
+    },
+    {
+      "id": 7,
+      "nombre": "Crema de Manos Karité",
+      "categoria": "Corporal",
+      "precio": 5200,
+      "descripcion": "Hidratación intensiva para manos resecas con manteca de karité pura.",
+      "imagen": "img/crema.webp",
+      "disponible": true,
+      "seccion": "nuevos_productos",
+      "promocion": true,
+      "stock": 40
+    },
+    {
+      "id": 8,
+      "nombre": "Bruma Facial Refrescante",
+      "categoria": "Skincare",
+      "precio": 9800,
+      "descripcion": "Agua termal con aloe vera para revitalizar la piel en cualquier momento.",
+      "imagen": "img/bruma.jpg",
+      "disponible": true,
+      "seccion": "nuevos_productos",
+      "promocion": false,
+      "stock": 10
+    }
+  ],
+  "orders": [
+    {
+      "numero": "PED-E2E-0001",
+      "usuario": "cliente",
+      "telefono": "8888-0001",
+      "direccion": "San José, Barrio Escalante",
+      "estado": "Pendiente",
+      "productos": [
+        { "nombre": "Base de Maquillaje Mate", "cantidad": 1, "precio": 18500 },
+        { "nombre": "Crema de Manos Karité", "cantidad": 2, "precio": 5200 }
+      ]
+    }
+  ]
+}

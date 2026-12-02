@@ -85,8 +85,9 @@ Además de los mínimos solicitados, la aplicación protege las operaciones admi
 |   |   |-- clients/    # cliente HTTP (Axios)
 |   |   |-- tests/      # casos por área y punto de entrada
 |   |   `-- utils/      # utilidades compartidas
-|   |-- config/         # configuración de Vitest
+|   |-- config/         # configuración de Vitest y Playwright
 |   |-- data/           # datos de prueba
+|   |-- e2e/            # pruebas E2E de interfaz con Playwright (ver test/e2e/README.md)
 |   |-- jmeter/         # planes y datos de JMeter
 |   `-- unit/           # pruebas unitarias del backend
 |-- .env.example
@@ -253,6 +254,13 @@ npm run build
 Las pruebas del backend cubren el rol seguro de registro, identificadores de producto, disponibilidad del carrito, integridad de categorías, validaciones/compensación de stock durante la creación de órdenes y controles de seguridad HTTP. `npm test` también verifica la sintaxis de los puntos de entrada y scripts.
 
 Las pruebas unitarias usan dobles de los modelos y no sustituyen una prueba de integración con una instancia real de MongoDB. La conversión de moneda también requiere acceso a Internet en tiempo de ejecución.
+
+Las pruebas E2E de interfaz, con **Playwright**, recorren la SPA, la API y MongoDB juntas con Page Object Model y datos en JSON. Levantan su propio servidor contra una base aislada y dejan reporte HTML, JUnit, capturas y log en `reports/e2e/`. La arquitectura, los 24 casos mínimos y los defectos detectados están en [`test/e2e/README.md`](test/e2e/README.md):
+
+```bash
+npx playwright install chromium
+npm run test:e2e
+```
 
 ### Prueba integral con JMeter
 

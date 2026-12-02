@@ -1,0 +1,22 @@
+{
+  "newProduct": {
+    "nombre": "Mascarilla de Arcilla Verde",
+    "categoria": "Skincare",
+    "ruta": "/categoria/skincare",
+    "precio": 7800,
+    "stock": 15,
+    "descripcion": "Mascarilla purificante que controla el brillo y limpia los poros.",
+    "disponible": true
+  },
+  "newCategory": {
+    "nombre": "Accesorios",
+    "slug": "accesorios",
+    "ruta": "/categoria/accesorios"
+  },
+  "orderStatus": {
+    "numero": "PED-E2E-0001",
+    "cliente": "cliente",
+    "estadoInicial": "Pendiente",
+    "nuevoEstado": "En camino"
+  }
+}

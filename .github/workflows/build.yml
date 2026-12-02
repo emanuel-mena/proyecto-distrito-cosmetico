@@ -27,6 +27,9 @@ jobs:
         with:
           node-version: 24
           cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            distrito-cosmetico-frontend/package-lock.json
 
       - name: Instalar dependencias
         run: npm ci --ignore-scripts
@@ -36,6 +39,15 @@ jobs:
 
       - name: Pruebas API con cobertura
         run: npm run test:api:coverage
+
+      - name: Compilar frontend para E2E
+        run: npm run build
+
+      - name: Instalar navegador de Playwright
+        run: npx playwright install --with-deps chromium
+
+      - name: Pruebas E2E (Playwright)
+        run: npm run test:e2e
 
       - name: Publicar reportes de pruebas
         if: always()
