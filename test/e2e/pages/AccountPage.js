@@ -6,7 +6,9 @@ const { parseAmount } = require("../utils/money");
 class AccountPage extends BasePage {
   constructor(page) {
     super(page);
-    this.greeting = page.getByRole("main").getByRole("heading", { level: 3 });
+    // El nombre acota el saludo: mientras la vista (carga diferida) se descarga, la
+    // página anterior sigue visible y sus tarjetas de producto también son <h3>.
+    this.greeting = page.getByRole("main").getByRole("heading", { level: 3, name: /^Hola,/ });
     this.ordersPanel = page
       .locator(".card")
       .filter({ has: page.getByRole("heading", { name: "Mis Pedidos" }) });
